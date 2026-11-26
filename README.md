@@ -1,7 +1,7 @@
 # Pikkukarhun joulumatka – tuki ja tietosuoja
 
-Tämä repo on Pikkukarhun joulumatka -sovelluksen (iPhone ja iPad) julkinen tukisivu ja tietosuojaseloste.
-Sivut julkaistaan GitHub Pagesilla, ja niiden osoitteet ovat App Store Connectissa:
+Tämä repo on Pikkukarhun joulumatka -sovelluksen (iPhone, iPad ja Android) julkinen tukisivu ja tietosuojaseloste.
+Sivut julkaistaan GitHub Pagesilla, ja niiden osoitteet ovat App Store Connectissa ja Google Play Consolessa:
 
 - Tukisivu: https://58smdstjdt-sys.github.io/joulumatka-tuki/
 - Tietosuojaseloste: https://58smdstjdt-sys.github.io/joulumatka-tuki/privacy.html
