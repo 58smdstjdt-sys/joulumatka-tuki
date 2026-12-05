@@ -3,8 +3,8 @@
 Tämä repo on Pikkukarhun joulumatka -sovelluksen (iPhone, iPad ja Android) julkinen tukisivu ja tietosuojaseloste.
 Sivut julkaistaan GitHub Pagesilla, ja niiden osoitteet ovat App Store Connectissa ja Google Play Consolessa:
 
-- Tukisivu: https://58smdstjdt-sys.github.io/joulumatka-tuki/
-- Tietosuojaseloste: https://58smdstjdt-sys.github.io/joulumatka-tuki/privacy.html
+- Tukisivu: https://someset.eu/joulumatka-tuki/
+- Tietosuojaseloste: https://someset.eu/joulumatka-tuki/privacy.html
 
 Molemmilla sivuilla on kaikki sovelluksen 10 kieltä (fi, sv, en, de, es, da, nb, fr, it, ja) omina osioinaan.
 Kielivalikon linkit (`#fi`, `#sv` …) ja tukisivun linkit `privacy.html#<kieli>` osoittavat osioiden id:ihin.
